@@ -29,6 +29,7 @@ Grid search reduction: grid search is taking in potential parameters and then te
 https://www.linkedin.com/advice/3/how-do-you-avoid-overfitting-underfitting-when
 
 Aif360 output:
+
 -first display data
 
 -then display percentage of privilege group(male) and unprivileged female, then what percent of male group have positive label (churn of 1) and negative label: churn of 0. Then same for female group
