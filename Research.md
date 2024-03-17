@@ -30,11 +30,18 @@ https://www.linkedin.com/advice/3/how-do-you-avoid-overfitting-underfitting-when
 
 Aif360 output:
 -first display data
+
 -then display percentage of privilege group(male) and unprivileged female, then what percent of male group have positive label (churn of 1) and negative label: churn of 0. Then same for female group
+
 -normalizes some data between 0 and 1, and change indexes to 0-9999
+
 -creates folds_index which contains 5 folds each fold being 2000 random indexes. Then for each fold add all the indexes into train_index if they are not in the fold. So now for each test_fold we have 2000 indexes and a train_index that has 8000 indexes
+
 -then we stop using indices and have the same things but as rows: train_set and test_set
+
 -then we use train_test_process on the train set and test set to create a test_pred
+
 -then we get the metrics of how well the test_process worked at generating predictions for each fold.
+
 
 
