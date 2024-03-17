@@ -21,5 +21,10 @@ Disparate Impact Remover (DIR): unlike reweighting which kind of just ignores ce
 ![image](https://github.com/nbel806/700/assets/100457787/1fbba9a9-e727-4a7c-801b-22fd91c7b3ee)
 ![image](https://github.com/nbel806/700/assets/100457787/3ffb1d64-d425-403f-ba99-77695ecee46d)
 
+In-process methods()
+Adversarial debiasing: 2 algorithms predictor, adversary. Predictors job is to get more accurate predictions about what the label will be, adversary will check the predictions to ensure the predictions are not using the sensitive attribute. 
+https://arxiv.org/abs/1801.07593
 
+Grid search reduction: grid search is taking in potential parameters and then testing all of them to find the optimal settings.
+https://www.linkedin.com/advice/3/how-do-you-avoid-overfitting-underfitting-when
 
