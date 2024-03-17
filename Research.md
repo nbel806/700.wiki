@@ -1,11 +1,25 @@
-Welcome to the 700 wiki!
-
 Ethical Framework github by Hydracerynitis
 
 AIF360: tabular data
-Discrimination-aware classification problem: The inputs are a labelled dataset including a tuple of data and a label based on past data and one or more sensitive attributes
-output: a classifier which can look at new tuples of data and predict a label without discrimination based on the sensitive attribute.
-Example: 
-data: bank customers have a tuple of their details including: age, gender, income, credit score, race, occupation. Each bank customer also has a label such as whether or whether they have not defaulted previously. The sensitive attribute will be race
+Discrimination-aware classification problem: The inputs are a labelled dataset including a tuple of data and a label based on past data and one or more sensitive attributes. The output is a classifier which can look at new tuples of data and predict a label without discrimination based on the sensitive attribute.
 
-Then a classifier can be used which when given a new customer tuple of details to predict whether or not it believes the customer will default 
+Example: 
+data: bank customers have a tuple of their details including: age, gender, income, credit score, race, occupation. Each bank customer also has a label such as whether or whether they have not defaulted previously. The sensitive attribute will be race. Then a classifier can be used which when given a new customer tuple of details to predict whether or not it believes the customer will default 
+
+Bias mitigation implementations used in AIF360:
+pre processing(change data before it is entered into a classification algorithm)
+
+Reweighting: 
+altering the weights of the data in the tuples. EG. setting weight of sensitive attribute to 0 and reducing weights of attributes that are correlated with the sensitive attribute
+http://doi.org/10.1007/s10115-011-0463-8
+
+According to https://towardsdatascience.com/ai-fairness-explanation-of-disparate-impact-remover-ce0da59451f1
+outright removing or setting weight to 0 rarely fixes the problem due to: "Opportunities experienced by the privileged group may not have been presented to the unprivileged group; members of each group may not have access to the same resources, whether financial or otherwise. This means their circumstances, and consequently, their features for a machine learning model, are different and not necessarily comparable. This is a consequence of systematic bias."
+
+Disparate Impact Remover (DIR): unlike reweighting which kind of just ignores certain features more than others DIR will look 2 groups with different sensitive attribute such as race and change a feature of that group eg. another attribute such as income or even the label itself(chance of default) such that the distribution of that attribute is the same for both races. This would mean that the least likely to default people from a certain race have the same probability of defaulting as the least likely to default people from another race. In effect maintaining same race ranking
+![image](https://github.com/nbel806/700/assets/100457787/dad56405-5c8e-44ee-820b-ab8ea7bead39)
+![image](https://github.com/nbel806/700/assets/100457787/1fbba9a9-e727-4a7c-801b-22fd91c7b3ee)
+![image](https://github.com/nbel806/700/assets/100457787/3ffb1d64-d425-403f-ba99-77695ecee46d)
+
+
+
