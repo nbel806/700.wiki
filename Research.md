@@ -45,4 +45,27 @@ Aif360 output:
 -then we get the metrics of how well the test_process worked at generating predictions for each fold.
 
 
+Bert HuggingFace:
+-imdb =  contains dictionary containing test, train arrays which have labels(positive or negative) and the review itself
+-preprocess text(reviews) everywhere in imdb to create: tokenized_imdb
+-data-collator is to make text the same size(smaller inputs get spaces added to make same size)
+-example main metric used is accuracy
+
+Training args:
+Learning rate - how fast it parameters get updated, lower learning rate will take  longer to converge on best parameters
+per_device_train_batch_size: This parameter determines the batch size used during training on each GPU or device. Larger batch sizes can speed up training but require more memory.\
+Per_device_eval_batch_size: evaluation data instead of training data.
+num_train_epochs: (complete passes through the training data) 
+weight_decay: Weight decay is a form of regularization that prevents the model's weights from growing too large during training, helping to prevent overfitting.
+evaluation_strategy: This parameter determines when evaluation should be performed during training. "no" disables evaluation, "steps" triggers evaluation at specified intervals, and "epoch" evaluates at the end of each epoch.
+save_strategy: It specifies when to save model checkpoints during training. Same times as evaluation strategy
+load_best_model_at_end: If set to True, the trainer loads the best model checkpoint based on the evaluation metric specified.
+push_to_hub: If True, it pushes the final trained model to the Hugging Face Hub after training.
+
+Basically if we have 25000 rows of test data
+The training will first look at row 1 say with random parameters, if it predicts the label correctly then we go to row 2. If it doesn’t then it might change the parameters a bit with the learning rate showing how much  to change the parameters by before going to row 2 and so on until we reach row 25000. Then if epochs greater than 1 it will do this process again and again for epoch number of times.
+
+
+
+
 
