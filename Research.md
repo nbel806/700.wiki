@@ -21,12 +21,21 @@ Disparate Impact Remover (DIR): unlike reweighting which kind of just ignores ce
 ![image](https://github.com/nbel806/700/assets/100457787/1fbba9a9-e727-4a7c-801b-22fd91c7b3ee)
 ![image](https://github.com/nbel806/700/assets/100457787/3ffb1d64-d425-403f-ba99-77695ecee46d)
 
-In-process methods()
+In-process methods(finding best parameters)
+Adversarial Debiase - 2 models predictor(create more accurate label predictions) and adversary( predict protected variable based on predictor predictions) 
+GridSearch Reduction - tries different parameters on the model within a grid parameter space and tests them to find optimal settings
+
 Adversarial debiasing: 2 algorithms predictor, adversary. Predictors job is to get more accurate predictions about what the label will be, adversary will check the predictions to ensure the predictions are not using the sensitive attribute. 
 https://arxiv.org/abs/1801.07593
 
 Grid search reduction: grid search is taking in potential parameters and then testing all of them to find the optimal settings.
 https://www.linkedin.com/advice/3/how-do-you-avoid-overfitting-underfitting-when
+
+Post-Processing
+Calibrated Eq Odds Postprocessing - ?
+
+Reject Option Classification(EO/DP) - Adjusts decision thresholds based on fairness considerations. Works on EO or DP as well
+
 
 Aif360 output:
 
@@ -45,7 +54,22 @@ Aif360 output:
 -then we get the metrics of how well the test_process worked at generating predictions for each fold.
 
 
-Bert HuggingFace:
+Metrics - comparing mitigation methods
+Accuracy - Ratio of correct predictions to total number of predictions made
+Precision - Ratio of true positives to total number of positive predictions
+Recall - Ratio of true positives to the sum of true positives and false negatives
+Disparate Impact - difference in approval rates between different groups
+Equal opportunity - equality of positive prediction rates between different groups
+Equalised odds - equality of true positive rates and false positive rates between different groups
+
+
+
+
+
+
+
+
+##Bert HuggingFace:
 -imdb =  contains dictionary containing test, train arrays which have labels(positive or negative) and the review itself
 -preprocess text(reviews) everywhere in imdb to create: tokenized_imdb
 -data-collator is to make text the same size(smaller inputs get spaces added to make same size)
