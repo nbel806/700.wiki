@@ -17,9 +17,7 @@ According to https://towardsdatascience.com/ai-fairness-explanation-of-disparate
 outright removing or setting weight to 0 rarely fixes the problem due to: "Opportunities experienced by the privileged group may not have been presented to the unprivileged group; members of each group may not have access to the same resources, whether financial or otherwise. This means their circumstances, and consequently, their features for a machine learning model, are different and not necessarily comparable. This is a consequence of systematic bias."
 
 Disparate Impact Remover (DIR): unlike reweighting which kind of just ignores certain features more than others DIR will look 2 groups with different sensitive attribute such as race and change a feature of that group eg. another attribute such as income or even the label itself(chance of default) such that the distribution of that attribute is the same for both races. This would mean that the least likely to default people from a certain race have the same probability of defaulting as the least likely to default people from another race. In effect maintaining same race ranking
-![image](https://github.com/nbel806/700/assets/100457787/dad56405-5c8e-44ee-820b-ab8ea7bead39)
-![image](https://github.com/nbel806/700/assets/100457787/1fbba9a9-e727-4a7c-801b-22fd91c7b3ee)
-![image](https://github.com/nbel806/700/assets/100457787/3ffb1d64-d425-403f-ba99-77695ecee46d)
+![image](https://github.com/nbel806/700/assets/100457787/2ab6e068-58d6-41ff-930a-6dfa994dc42a)
 
 In-process methods(finding best parameters)
 Adversarial Debiase - 2 models predictor(create more accurate label predictions) and adversary( predict protected variable based on predictor predictions) 
