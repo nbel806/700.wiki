@@ -20,9 +20,11 @@ Web Tools and Applications
 * Other Research - Research that didn't make it into a delivearable
 * Tool Development - Summary of the sprints for the development of the tool
 
-## Team
+## Our Team
 * Nathan Bell
 * Troy Murdoch
+
+A very special thank you to our supervisor and co-supervisor for their guidance and continued passion towards the project.
 
 ### Supervisor
 * Gill Dobbie
