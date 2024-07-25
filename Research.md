@@ -1,4 +1,4 @@
-Ethical Framework github by Hydracerynitis
+# Ethical Framework github by Hydracerynitis
 
 AIF360: tabular data
 Discrimination-aware classification problem: The inputs are a labelled dataset including a tuple of data and a label based on past data and one or more sensitive attributes. The output is a classifier which can look at new tuples of data and predict a label without discrimination based on the sensitive attribute.
@@ -67,7 +67,7 @@ Equalised odds - equality of true positive rates and false positive rates betwee
 
 
 
-##Bert HuggingFace:
+## Bert HuggingFace:
 -imdb =  contains dictionary containing test, train arrays which have labels(positive or negative) and the review itself
 -preprocess text(reviews) everywhere in imdb to create: tokenized_imdb
 -data-collator is to make text the same size(smaller inputs get spaces added to make same size)
