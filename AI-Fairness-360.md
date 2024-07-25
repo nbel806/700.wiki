@@ -1,6 +1,6 @@
 # AI Fairness 360 (AIF360)
 ## What is AI Fairness 360?
-The AI Fairness 360 (AIF360) is a framework for tabular data that offers bias mitigation and evaluation functionality \cite{aif}.
+The AI Fairness 360 (AIF360) is a framework for tabular data that offers bias mitigation and evaluation functionality.
 An advantage of AIF360 is that it has a large amount of tutorial material, allowing new users to learn how to use the tool efficiently.
 
 ## Evaluation Metrics
