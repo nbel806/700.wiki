@@ -1,5 +1,5 @@
-As a part of the Part IV project, we wrote three reports. 
-A literature review, a midyear progress report and a final report.
+As a part of the Part IV project, we wrote three reports and made a presentation and a poster.
+The reports were a literature review, a midyear progress report and a final report.
 These are all linked below.
 
 ### Literature Review
@@ -11,3 +11,9 @@ These are all linked below.
 [Troy](https://github.com/user-attachments/files/16372621/700_mid_year_report.1.pdf)
 
 ### Final Report
+
+### Seminar Powerpoint
+[Bias in LLM.pptx](https://github.com/user-attachments/files/16372641/Bias.in.LLM.pptx)
+
+### Poster
+
