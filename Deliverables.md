@@ -3,12 +3,12 @@ The reports were a literature review, a midyear progress report and a final repo
 These are all linked below.
 
 ### Literature Review
-[Nathan](https://github.com/user-attachments/files/16372610/Nathan_Bell_Literature_Review.2.1.pdf)
-[Troy](https://github.com/user-attachments/files/16372614/literature_review_Troy.3.pdf)
+[Nathan.pdf](https://github.com/user-attachments/files/16372610/Nathan_Bell_Literature_Review.2.1.pdf)
+[Troy.pdf](https://github.com/user-attachments/files/16372614/literature_review_Troy.3.pdf)
 
 ### Mid-year Progress Report
-[Nathan](https://github.com/user-attachments/files/16372624/Nathan_Bell_Mid_year.1.pdf)
-[Troy](https://github.com/user-attachments/files/16372621/700_mid_year_report.1.pdf)
+[Nathan.pdf](https://github.com/user-attachments/files/16372624/Nathan_Bell_Mid_year.1.pdf)
+[Troy.pdf](https://github.com/user-attachments/files/16372621/700_mid_year_report.1.pdf)
 
 ### Seminar Powerpoint
 [Bias in LLM.pptx](https://github.com/user-attachments/files/16372641/Bias.in.LLM.pptx)
