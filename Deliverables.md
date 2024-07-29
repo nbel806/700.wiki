@@ -10,10 +10,10 @@ These are all linked below.
 [Nathan](https://github.com/user-attachments/files/16372624/Nathan_Bell_Mid_year.1.pdf)
 [Troy](https://github.com/user-attachments/files/16372621/700_mid_year_report.1.pdf)
 
-### Final Report
-
 ### Seminar Powerpoint
 [Bias in LLM.pptx](https://github.com/user-attachments/files/16372641/Bias.in.LLM.pptx)
 
 ### Poster
+
+### Final Report
 
