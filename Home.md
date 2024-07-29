@@ -21,7 +21,7 @@ Imagine a scenario where a government employee wants to utilize an LLM to speed 
 
 ## Summary of Wiki
 * Deliverables - Includes all the reports, PowerPoint, and posters for the Part IV project.
-* Other Research - Research that didn't make it into a deliverable
+* Additional Research - Research that didn't make it into a deliverable
 * Tool Development - Summary of the sprints for the development of the tool
 
 ## Our Team
